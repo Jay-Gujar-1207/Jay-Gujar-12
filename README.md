@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm Jay Gujar
-**Aspiring Software Engineer | Learning Machine Learning & Data Science | Exploring Backend Development**
+**Aspiring Software Engineer | Learning Machine Learning & Data Science **
 
 - 🌱 **I’m currently learning:** ML with Data science , backend development
 - 👯 **I’m looking to collaborate on:** open to internships & projects to improve myself
